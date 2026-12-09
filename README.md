@@ -8,4 +8,4 @@ Google Summer of Code @ Git ’26 Mentored by [Karthik](https://github.com/karth
 
 My [blog](https://pablosabater.dev)
 
-I like C mostly but I also code in C++, Typescript, Rust and Go
+I like C mostly but I also code in C++, Typescript and Rust
